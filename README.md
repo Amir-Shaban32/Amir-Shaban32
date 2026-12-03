@@ -16,7 +16,8 @@ Computer Engineering student at Mansoura University (graduating June 2027). I bu
 
 ## Competitive Programming
 
-Codeforces: [AmirShaban](https://codeforces.com/profile/AmirShaban), max rating 1355 (Pupil), 200+ problems solved.
+- Codeforces: [AmirShaban](https://codeforces.com/profile/AmirShaban), max rating 1355 (Pupil), 200+ problems solved.
+- LeetCode: [AmirShaban](https://leetcode.com/u/amirshaban973/), 60+ problems solved.
 
 ## Contact
 
